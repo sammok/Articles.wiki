@@ -1,0 +1,3 @@
+- 浏览器滚动时，会暂停 JS, css animation 执行
+- location.href 无效, 使用 a 标签代替动态跳转
+- 注意事件点透
